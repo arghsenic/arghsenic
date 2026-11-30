@@ -23,3 +23,10 @@
 </p>
 
 </td> </tr> </table>
+
+<hr>
+
+<p align="center">
+  <img src="https://i.postimg.cc/v874y2wm/image.png" width="30"> merry fucking christmas <img src="https://i.postimg.cc/YCP9RJYh/image.png" width="30"> <br>
+  color my <img src="https://i.postimg.cc/VNSScYmq/image.png" width="30"> <a href="https://colormytree.me/2026/01M8PF2HNW6BYMTJSEWR838WEX">tree</a>
+</p>
