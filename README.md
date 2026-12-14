@@ -10,7 +10,8 @@
   <img src="https://i.postimg.cc/kgsCHCbS/006796781c29ff3118afcfe2e59804c3.jpg" width="400" align="center">
   <br> <br>
   docks or fts/fsr/gtc ⠀⠀ protree do not interact <br>
-  w2i if unresponsive ⠀⠀ don't be shy to int with me!! i don't bite :P <br> <br>
+  w2i if unresponsive ⠀⠀ don't be shy to int with me!! i don't bite :P <br>
+  idc about copying/inspo, do whatever u want forever <br> <br>
   usually online in the evenings (my time), or any time on weekends
 
 </p>
