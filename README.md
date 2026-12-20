@@ -7,7 +7,7 @@
 <hr>
 
 <p align="center">
-  <img src="https://i.postimg.cc/kgsCHCbS/006796781c29ff3118afcfe2e59804c3.jpg" width="400" align="center">
+  <img src="https://i.postimg.cc/LsZxXRT1/46959f9e46be735a1c701e8b4bb23512b4e8401a.jpg" width="400" align="center">
   <br> <br>
   docks or fts/fsr/gtc ⠀⠀ protree do not interact <br>
   w2i if unresponsive ⠀⠀ don't be shy to int with me!! i don't bite :P <br>
