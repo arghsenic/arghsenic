@@ -1,7 +1,7 @@
 <table align="center"> <tr> <td width="580">
 
 <p align="center">
-  <img src="https://i.postimg.cc/nLpqLBjt/a1f8251d2e4ec40793af55f7bc54b779.jpg" width="500" align="center">
+  <img src="https://i.postimg.cc/cJkBChp8/image.png" width="500" align="center">
   <br> <br>
   docks or fts/fsr/gtc ⠀⠀ protree do not interact <br>
   w2i if unresponsive <br>
